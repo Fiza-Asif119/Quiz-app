@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JavaScript Quiz App</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="script.js">
+</head>
+<body>
+
+  <!-- Sign Up Page -->
+  <div class="container" id="signup-container">
+    <h1>Sign Up to Start Quiz</h1>
+    <input type="text" id="name" placeholder="Enter your name" /><br>
+    <input type="email" id="email" placeholder="Enter your email" /><br>
+    <input type="password" id="password" placeholder="Create a password" /><br>
+    <button id="signup-btn">Sign Up</button>
+  </div>
+
+  <!-- Quiz Page -->
+  <div class="container hidden" id="quiz-container">
+    <h1 id="greeting"></h1>
+    <p id="question-number"></p>
+    <p id="question"></p>
+    <div id="choices"></div>
+    <button id="next-btn" style="display:none;">Next</button>
+    <p id="result"></p>
+    <p id="motivation"></p>
+  </div>
+</body>
+</html>

@@ -1,0 +1,103 @@
+body {
+      font-family: "Poppins", sans-serif;
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      color: #333;
+    }
+
+    .container {
+      background: #fff;
+      border-radius: 20px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+      width: 90%;
+      max-width: 500px;
+      padding: 30px;
+      text-align: center;
+      animation: fadeIn 0.6s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    h1 {
+      color: #4a47a3;
+    }
+
+    button {
+      background-color: #4a47a3;
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      margin-top: 15px;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background-color: #5f5cd7;
+      transform: translateY(-2px);
+    }
+
+    input {
+      padding: 10px;
+      width: 80%;
+      border: 2px solid #ccc;
+      border-radius: 8px;
+      margin-top: 10px;
+      font-size: 16px;
+      text-align: center;
+    }
+
+    .choice-btn {
+      display: block;
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border: 2px solid #4a47a3;
+      border-radius: 8px;
+      background: white;
+      color: #4a47a3;
+      font-weight: bold;
+      transition: 0.3s;
+      cursor: pointer;
+    }
+
+    .choice-btn:hover {
+      background-color: #4a47a3;
+      color: white;
+    }
+
+    .choice-btn.selected {
+      background-color: #4a47a3;
+      color: white;
+    }
+
+    #result {
+      font-size: 20px;
+      margin-top: 20px;
+      color: #333;
+    }
+
+    #motivation {
+      font-weight: bold;
+      margin-top: 10px;
+      color: #4a47a3;
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    #question-number {
+      font-weight: bold;
+      color: #4a47a3;
+      margin-bottom: 10px;
+    }
